@@ -4,11 +4,12 @@ Say a phrase, and VoicePossible presses the keys, types the text or runs the scr
 your game or app.
 
 - Understands you on your own computer; no recording is kept or sent.
-- A set of commands for each game, which run only while that game has focus.
+- For games, and for apps with many shortcuts, such as Blender, Photoshop or Unity.
+- A set of commands for each game or app, which run only while it has focus.
 - Keys, macros, mouse and sounds. A license adds programs, scripts,
   repeating commands and themes.
 - Works in eleven languages.
-- Can set up a game for you with an AI model of your own, if you want.
+- Can set up a game or app for you with an AI model of your own, if you want.
 
 ## Download
 
